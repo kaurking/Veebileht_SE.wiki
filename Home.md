@@ -1,6 +1,6 @@
 Veebilehe Wiki.
 
-Meie veebileht on mõeldud filmihuvilistele. Veebilehel saad sa otsida väga suure valikuga filme. Neid filme saad sa lisada kahele alamlehele: 1. vaadatud filmide leht ja 2. filmide leht, mida plaanid vaadata. Selliselt omad sa ülevaadet selle kohta, mida juba vaadanud oled ja ei unusta kunagi sõprade soovitatud filme. Profiili all saad endale valida isegi nime ja profiilipildi, ning näed palju sul mõlemas listis filme kokku on. Tulevikus saad ka lisada vaadatud filmide juurde kommentaari ja hinde, kuidas film sulle meeldis ;). 
+Meie veebileht on mõeldud filmi ja anime huvilistele. Veebilehel saad sa otsida väga suure valikuga meediat. Neid saad sa lisada kahele alamlehele: 1. vaadatute leht ja 2. mida plaanid vaadata leht. Selliselt omad sa ülevaadet selle kohta, mida juba vaadanud oled ja ei unusta kunagi sõprade soovitatud filme. Profiili all saad endale valida isegi nime ja profiilipildi, ning näed palju sul mõlemas listis sisestusi kokku on. Vaadatud meedia juurde saad ka sisestada viiepunktiskaalal hinde. 
 
 Meie tiimis on Kaur Kingsepp, Raigo Leesment, Markus Post. Me ei ole veel veebilehtede loomises professionaalid, aga anname endast parima, et veebileht töötaks ja oleks kasutajale mugav. 
 
