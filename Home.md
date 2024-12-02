@@ -1,5 +1,5 @@
-11.11.2024
+Veebilehe Wiki.
 
-Rühmatöö tegemisel ei ole veel probleeme esinenud.
+Meie veebilehel saad sa otsida väga suure valikuga filme. Neid filme saad sa lisada kahele alamlehele: 1. vaadatud filmide leht ja 2. filmide leht, mida plaanid vaadata. Selliselt omad sa ülevaadet selle kohta, mida juba vaadanud oled ja ei unusta kunagi sõprade soovitatud filme. Profiili all saad endale valida isegi nime ja profiilipildi, ning näed palju sul mõlemas listis filme kokku on. Tulevikus saad ka lisada vaadatud filmide juurde kommentaari ja hinde, kuidas film sulle meeldeis ;). 
 
-Rühmatöö plaanis otsustatud käitumisnormid on jätkuvalt meile olulised ja ei vaja hetkel parandusi ega muudatusi.
+Meie tiimis on Kaur Kingsepp, Raigo Leesment, Markus Post. Me ei ole veel veebilehtede loomises professionaalid, aga anname endast parima, et veebileht töötaks ja oleks kasutajale mugav. 
